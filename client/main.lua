@@ -700,7 +700,7 @@ RegisterNetEvent('apartments:client:ChangeOutfit', function()
 end)
 
 RegisterNetEvent('apartments:client:Logout', function()
-    TriggerServerEvent('qb-houses:server:LogoutLocation')
+    TriggerServerEvent('ascend-houses:server:LogoutLocation')
 end)
 
 
