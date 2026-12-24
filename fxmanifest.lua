@@ -6,6 +6,7 @@ description 'Provides players with an apartment on server join'
 version '1.0.0'
 
 shared_scripts {
+    '@ascend-base/bridge/qb/names.lua', -- keep first
     'config.lua',
     '@ascend-base/shared/locale.lua',
     'locales/en.lua',
@@ -30,3 +31,5 @@ dependencies {
     'ascend-clothing',
     'ascend-weathersync',
 }
+
+provide 'qb-apartments'
